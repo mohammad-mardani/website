@@ -1,0 +1,25 @@
+{
+  "name": "mmardani-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "mmardani.ir — bilingual personal brand site of Mohammad Mardani Korani (Electronics/Electrical Engineer, IT Manager, Board Member). SSR Node.js + SQLite + blog CMS + newsletter engine.",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed": "node tools/seed.js",
+    "reset-db": "node tools/reset-db.js",
+    "images": "python3 tools/make_images.py",
+    "test": "node tools/test.js",
+    "test:smtp": "node tools/test-smtp.js",
+    "audit": "node tools/audit.js",
+    "dns": "node tools/dns-check.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "better-sqlite3": "11.5.0"
+  }
+}
